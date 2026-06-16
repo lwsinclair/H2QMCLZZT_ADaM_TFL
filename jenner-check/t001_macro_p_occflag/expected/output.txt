@@ -1,0 +1,13 @@
+
+  Obs      USUBJID          AEBODSYS    AEDECOD  AESEQ  TRTEMFL  AOCCFL  AOCCSFL  AOCCPFL
+-----  -----------  ----------------  ---------  -----  -------  ------  -------  -------
+    1  01-701-1023  SKIN              RASH           3  N
+    2  01-701-1001  GASTROINTESTINAL  NAUSEA         1  Y        Y       Y        Y
+    3  01-701-1001  GASTROINTESTINAL  NAUSEA         2  Y
+    4  01-701-1001  NERVOUS           HEADACHE       3  Y                Y        Y
+    5  01-701-1015  GASTROINTESTINAL  DIARRHOEA      1  Y        Y       Y        Y
+    6  01-701-1015  GASTROINTESTINAL  NAUSEA         2  Y                         Y
+    7  01-701-1023  NERVOUS           DIZZINESS      1  Y        Y       Y        Y
+    8  01-701-1023  NERVOUS           HEADACHE       2  Y                         Y
+
+

@@ -1,0 +1,9 @@
+
+  Obs  Unique Subject Identifier  Actual Treatment                   Parameter  Parameter Code  Time to Event Origin Date for Subject  Analysis Date  Analysis Relative Day  Analysis Value  Censor               Event or Censoring Description
+-----  -------------------------  ----------------  --------------------------  --------------  -------------------------------------  -------------  ---------------------  --------------  ------  -------------------------------------------
+    1  01-701-1001                Placebo           Time to Dermatologic Event  TTDERM                                      02JAN2013      14MAR2013                     72              72       0  Dermatologic event occurred
+    2  01-701-1015                Xanomeline_High   Time to Dermatologic Event  TTDERM                                      05JAN2013      25MAR2013                     80              80       1  Death
+    3  01-701-1023                Xanomeline_Low    Time to Dermatologic Event  TTDERM                                      10JAN2013      11FEB2013                     33              33       0  Dermatologic event occurred
+    4  01-701-1028                Placebo           Time to Dermatologic Event  TTDERM                                      12JAN2013      12FEB2013                     32              32       1  Early terminated without dermatologic event
+
+

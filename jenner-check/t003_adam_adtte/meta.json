@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_adam_adtte",
+  "source_file": "prod/adam/code/ADTTE.sas",
+  "source_blob_sha": "e5255bda4c59d138957842e3befd9a28c2bff201",
+  "source_commit": "e7436ed5db0ce65d293855d41b7e0ad3dd58ca97",
+  "tier": "mock_data",
+  "notes": "Production Time-to-Event ADaM derivation (ADTTE.sas) run unchanged. The platform '%include config/domino.sas' setup line is replaced by an autoexec that defines the ADAM library locally and builds small ADAE + ADSL samples (pipe-delimited so multi-word values like 'DERMATOLOGIC EVENTS' load cleanly). Derives ADT/CNSR/ADY/AVAL/PARAMCD/ASEQ; 4 subjects -> 2 events + 2 censored, verified via PROC PRINT."
+}

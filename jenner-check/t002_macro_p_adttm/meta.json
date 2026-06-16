@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_macro_p_adttm",
+  "source_file": "share/macros/p_adttm.sas",
+  "source_blob_sha": "1757b25453918a08d82f50cdb03474c7f005e578",
+  "source_commit": "e7436ed5db0ce65d293855d41b7e0ad3dd58ca97",
+  "tier": "macro_caller",
+  "notes": "p_adttm (SDTM ISO datetime -> numeric SAS date/time/datetime) loaded unchanged in autoexec. Caller exercises the core conversion path (no imputation, no comparator merge) on 5 SDTM --DTC strings of varying ISO precision built inline. Verifies ASTDT/ASTTM/ASTDTM derivation via PROC PRINT."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_macro_p_occflag",
+  "source_file": "share/macros/p_occflag.sas",
+  "source_blob_sha": "297f2d0839573f733024270dc68a50b7b1a10b1a",
+  "source_commit": "e7436ed5db0ce65d293855d41b7e0ad3dd58ca97",
+  "tier": "macro_caller",
+  "notes": "p_occflag (occurrence-flag macro) loaded unchanged in autoexec. Caller exercises the three documented flag types (AOCCFL/AOCCSFL/AOCCPFL) against an 8-row ADAE-shaped sample built inline. PROC SORT + DATA step first.-BY processing; PROC PRINT verifies the flags."
+}
